@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Generated reports and local media
+reports/*
+!reports/.gitkeep
+Dance_Analysis_Report_*.pdf
+docs/*Analysis*.pdf
+/Videos/
+data/videos/*
+!data/videos/.gitkeep
+Screenshot*.png
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.AVI
+
+# OS and editor files
+.DS_Store
+._*
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+tempCodeRunnerFile.py
+
+# Archives
+*.zip
